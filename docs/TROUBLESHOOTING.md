@@ -36,7 +36,7 @@ The machine has no KVM, and a VM can't start without it.
 
 - **On your own computer:** turn on virtualization (Intel VT-x / AMD-V) in the BIOS or UEFI, then `sudo modprobe kvm_intel` (or `kvm_amd`). `lscpu | grep -i virtualization` shows whether the CPU has it.
 - **Inside a virtual machine:** the host must enable *nested virtualization* for it. Most cloud VMs and CI runners don't: use a bare-metal instance, or a machine that does.
-- **Not Linux, or not x86_64?** cocoon needs Linux on x86_64 (arm64 is not released yet).
+- **Not Linux, not x86_64, or a kernel older than 6.8?** cocoon needs Linux 6.8 or newer on x86_64 (arm64 is not released yet). `uname -r` shows your kernel.
 
 ### ❌ `/dev/kvm answered -1, not API 12`
 

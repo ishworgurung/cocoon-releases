@@ -17,7 +17,7 @@ kernel, real tools and a project folder, and **nothing else**:
 
 | | |
 | --- | --- |
-| 🐧 **Linux on x86_64** | arm64 is not released yet |
+| 🐧 **Linux 6.8 or newer on x86_64** | arm64 is not released yet |
 | ⚙️ **KVM** | read and write access to `/dev/kvm` (usually: be in the `kvm` group) |
 | 🧱 **e2fsprogs** | `mkfs.ext4` and `debugfs` (installed on nearly every distribution) |
 | 💾 **~4 GB free disk** | for the first run; sessions use more while they run |
